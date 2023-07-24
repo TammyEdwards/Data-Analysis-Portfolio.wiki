@@ -1,0 +1,4 @@
+![](https://lens.google.com/search?ep=subb&hl=en-NG&p=Acn1BYcjoZOQ0O8oLaHTkzJRwOsYml8PvIMcys3YcHiHb5PxIvG4XmFIL-KANrV_Psr0h9lN8XmPOPvRhzlv3ACRI9Tgu1R2AOSM6kc_C6Abd3Y_cueVuO1imWFUOahv2PmnKK71VCWxS0NJ1E651Uxad0Ds_ahPe7Y4oDI7mxCGW3hEtEob4t8WCzcJXLKDe2h9BZvEaM7E8cn4XZg3WPL6qgleIwkIIBCrqyx7u4ykbNCcDEDQ8SlVBqUH3An5nZPKDZGHQnlIAOMyqbovsa3yba4JcOBampjYhfIkD_GfebgZiYhP5Bex1PrsBaTPby33Hy_S0EsIMMl4ip18yP2GgIY_46Ief_hdiLIDvN-6DJQf_FMsKwTvaTGJd-yPbvpqfjYpwQ%3D%3D#lns=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLG51bGwsIkVrY0tKR1ZsWldJd05qaGtMVFE0T0dFdE5EQXlOQzFoWlRjeExXWXlPRGN5WlRBNFl6Z3daQklmUVRaclZuUjZWbkZ0U25OWlRVNVhNbWhrWlMxeU5URnVObGh3TFcxQ1p3PT0iXQ==)
+
+![Sales Dashboard (2)](https://github.com/TammyEdwards/Data-Analysis-Portfolio/assets/72877048/8768cdc3-e053-476e-8c86-00d990012507)
+![Sales Dashboard (3)](https://github.com/TammyEdwards/Data-Analysis-Portfolio/assets/72877048/ad72547e-f253-4c3f-84de-b70b9dff71b4)
